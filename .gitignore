@@ -1,0 +1,15 @@
+# Local Python environments and caches
+.venv/
+venv/
+.python-runtime/
+.uv-cache/
+__pycache__/
+*.py[cod]
+
+# Editors
+.vscode/
+
+# Generated datasets, databases, and results
+data/
+database/
+results/
